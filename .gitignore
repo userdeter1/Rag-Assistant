@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+.env.local
+.next/
+chroma_db/
+chroma_data/
+*.tsbuildinfo
