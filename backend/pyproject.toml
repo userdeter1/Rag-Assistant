@@ -1,0 +1,18 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "RAG Chatbot Backend"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi==0.115.6",
+    "uvicorn[standard]==0.34.0",
+    "python-multipart==0.0.20",
+    "agno",
+    "groq==0.13.0",
+    "chromadb==0.5.23",
+    "python-dotenv==1.0.1",
+    "pypdf2==3.0.1",
+    "openai",
+    "pytest",
+    "httpx"
+]
