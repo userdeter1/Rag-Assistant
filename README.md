@@ -49,7 +49,7 @@ Avant de commencer, assurez-vous d'avoir installé :
 
 ### 1. Cloner le dépôt
 ```bash
-git clone <URL_DU_DEPOT>
+git clone https://github.com/userdeter1/Rag-Assistant.git
 cd rag-chatbot
 ```
 
