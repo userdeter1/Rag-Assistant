@@ -1,7 +1,7 @@
 from fastapi import HTTPException
 import chromadb
 from app.core.config import settings
-from agno.knowledge.embedder.openai_like import OpenAILikeEmbedder
+from agno.knowledge.embedder.fastembed import FastEmbedEmbedder
 from agno.agent import Agent
 from agno.models.groq import Groq
 
@@ -11,11 +11,7 @@ class ChatService:
         try:
             # 1. EMBED QUERY
             print("Step 1/4: Embedding query...")
-            embedder = OpenAILikeEmbedder(
-                api_key=settings.GROQ_API_KEY,
-                base_url="https://api.groq.com/openai/v1",
-                id="qwen3-embedding"
-            )
+            embedder = FastEmbedEmbedder()
             embedding = embedder.get_embedding(message)
             if not embedding:
                 raise HTTPException(status_code=500, detail="Failed to generate embedding for the query.")
@@ -53,7 +49,6 @@ class ChatService:
                     "3. Be concise, clear, and use markdown formatting (e.g., bullet points, bold text) to structure your response for readability.\n"
                     "4. Do not refer to the context directly in your final response (e.g., avoid phrases like 'According to the text...' or 'The context says...'). Just provide the answer."
                 ),
-                show_tool_calls=False,
                 markdown=True
             )
             

@@ -4,7 +4,7 @@ from PyPDF2 import PdfReader
 from app.core.config import settings
 
 from agno.knowledge.chunking.recursive import RecursiveChunking
-from agno.knowledge.embedder.openai_like import OpenAILikeEmbedder
+from agno.knowledge.embedder.fastembed import FastEmbedEmbedder
 from agno.knowledge.document import Document
 import chromadb
 
@@ -39,11 +39,7 @@ class IndexService:
 
             # 3. EMBED
             print("Step 3/4: Embedding...")
-            embedder = OpenAILikeEmbedder(
-                api_key=settings.GROQ_API_KEY,
-                base_url="https://api.groq.com/openai/v1",
-                id="qwen3-embedding"
-            )
+            embedder = FastEmbedEmbedder()
             
             # Extract texts from chunks and get embeddings
             # We assume chunk is an object with a 'text' property or it is a string.
@@ -76,4 +72,6 @@ class IndexService:
             return len(chunks)
 
         except Exception as e:
+            import traceback
+            traceback.print_exc()
             raise HTTPException(status_code=500, detail=str(e))

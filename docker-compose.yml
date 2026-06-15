@@ -8,9 +8,9 @@ services:
       - ./backend:/app
       - chroma_data:/app/chroma_data
     environment:
-      - CHROMA_DATA_DIR=/app/chroma_data
+      - CHROMA_PATH=/app/chroma_data
     env_file:
-      - ./backend/.env.local.example # Typically you'd use .env.local here, but using .example for testing scaffolding
+      - ./backend/.env.local
   
   frontend:
     build: ./frontend
@@ -21,7 +21,7 @@ services:
       - /app/node_modules
       - /app/.next
     env_file:
-      - ./frontend/.env.local.example # Using .example for testing scaffolding
+      - ./frontend/.env.local
     depends_on:
       - backend
 
