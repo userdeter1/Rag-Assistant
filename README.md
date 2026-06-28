@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 RAG Chatbot
+#  RAG Chatbot
 
 **Un Assistant IA intelligent capable de lire, comprendre et discuter de vos documents PDF.**
 
@@ -15,16 +15,16 @@
 
 ---
 
-## 🌟 Fonctionnalités
+##  Fonctionnalités
 
-* 📄 **Indexation de Documents (PDF)** : Glissez et déposez simplement vos fichiers PDF pour les ajouter à la base de connaissances de l'IA.
-* ⚡ **Traitement Local des Vecteurs** : Génération d'embeddings locaux et ultra-rapides grâce à **FastEmbed** (`BAAI/bge-small-en-v1.5`), garantissant une confidentialité maximale sur l'extraction des données.
-* 🧠 **Génération Augmentée (RAG)** : Utilise l'API **Groq** (modèle `Llama-3.3-70b-versatile`) pour une génération de texte extrêmement rapide et précise basée exclusivement sur les documents fournis.
-* 🗄️ **Stockage Vectoriel Robuste** : Utilisation de **ChromaDB** pour le stockage persistant et la recherche des embeddings.
-* 💻 **Interface Utilisateur Moderne** : Une UI élégante, sombre et minimaliste développée avec **Next.js** et **Tailwind CSS**.
-* 🐳 **Déploiement Simplifié** : Environnement entièrement conteneurisé avec **Docker Compose**.
+*  **Indexation de Documents (PDF)** : Glissez et déposez simplement vos fichiers PDF pour les ajouter à la base de connaissances de l'IA.
+*  **Traitement Local des Vecteurs** : Génération d'embeddings locaux et ultra-rapides grâce à **FastEmbed** (`BAAI/bge-small-en-v1.5`), garantissant une confidentialité maximale sur l'extraction des données.
+*  **Génération Augmentée (RAG)** : Utilise l'API **Groq** (modèle `Llama-3.3-70b-versatile`) pour une génération de texte extrêmement rapide et précise basée exclusivement sur les documents fournis.
+*  **Stockage Vectoriel Robuste** : Utilisation de **ChromaDB** pour le stockage persistant et la recherche des embeddings.
+*  **Interface Utilisateur Moderne** : Une UI élégante, sombre et minimaliste développée avec **Next.js** et **Tailwind CSS**.
+*  **Déploiement Simplifié** : Environnement entièrement conteneurisé avec **Docker Compose**.
 
-## 🏗️ Architecture
+##  Architecture
 
 Le projet est divisé en deux parties principales :
 
@@ -38,14 +38,14 @@ Le projet est divisé en deux parties principales :
    - **Agno Framework** pour orchestrer le RAG (Agents, Chunks, Embeddings).
    - **ChromaDB** pour stocker de façon persistante la base de données vectorielle.
 
-## 📋 Prérequis
+##  Prérequis
 
 Avant de commencer, assurez-vous d'avoir installé :
 - [Docker](https://docs.docker.com/get-docker/)
 - [Docker Compose](https://docs.docker.com/compose/install/)
 - Une clé API [Groq](https://console.groq.com/) valide.
 
-## 🚀 Installation
+##  Installation
 
 ### 1. Cloner le dépôt
 ```bash
@@ -86,7 +86,7 @@ L'application sera alors accessible :
 - **Frontend** : [http://localhost:3000](http://localhost:3000)
 - **Backend API Docs** : [http://localhost:8000/docs](http://localhost:8000/docs)
 
-## 💡 Utilisation
+##  Utilisation
 
 1. Accédez à l'interface via votre navigateur à `http://localhost:3000`.
 2. Cliquez sur le bouton **"Index Documents"** en haut à droite.
